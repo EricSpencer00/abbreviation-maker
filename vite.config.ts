@@ -1,10 +1,8 @@
-import path from "path"
 import { defineConfig } from "vite"
 import react from "@vitejs/plugin-react"
-import tailwindcss from "@tailwindcss/vite"
 
 export default defineConfig({
+  // The app is hosted under this path, not at a domain root.
   base: "/abbreviation/",
-  plugins: [react(), tailwindcss()],
-  resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
+  plugins: [react()],
 })
